@@ -1,0 +1,18 @@
+#au{position:fixed;inset:0;z-index:100;display:none;grid-template-columns:1.25fr 1fr;background:#F1EFE9;color:#171717;overflow:auto}#au.on{display:grid}
+#aa{position:relative;min-height:100%;background:#D7CFC1;overflow:hidden}#aa img{position:absolute;object-fit:contain;background:#fff;padding:8px;box-shadow:6px 10px 22px #0004}
+#ap{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:40px clamp(24px,5vw,80px)}#ap h2{font-size:clamp(30px,3.4vw,52px);line-height:1.05}
+#ap>img{width:190px;background:#000;padding:8px}#ap label{display:grid;gap:4px}#ap input{font:16px Inter,sans-serif;padding:11px 0;border:0;border-bottom:1px solid #171717;background:none;border-radius:0}
+#ap ul{list-style:none;padding:0}#ap li{display:flex;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid #AAA49A;padding:8px 0}
+#ap>button{align-self:flex-start;border:0;padding-left:0}
+#ab{position:fixed;left:50%;transform:translateX(-50%);top:6px;z-index:85;background:#171717;color:#F1EFE9}
+@media(max-width:760px){#au.on{display:block}#aa{height:34vh;min-height:0}}
+#au{background:#171717;color:#F1EFE9;grid-template-columns:1.5fr 1fr}
+#aa{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:14px;padding:58px 28px 24px;height:100%;min-height:560px;background:linear-gradient(152deg,transparent 0 44%,#3a0f12 44.2% 78%,#D7CFC1 78.2%),#2a0c0f}
+#aa img{position:static;width:100%;height:100%;min-height:0;object-fit:cover;padding:0;background:#e9e6e1;border-radius:999px 999px 6px 6px;box-shadow:0 14px 30px #0007}
+#aa img:nth-child(3n+2){transform:translateY(-34px)}
+#aa::before{content:'';position:absolute;left:5%;right:5%;top:14px;border-top:2px solid #AAA49A}
+#aa img:nth-child(-n+4){object-fit:contain}
+#aa img:nth-child(1){background:#fff}#aa img:nth-child(2){background:#f4f4f2}#aa img:nth-child(3){background:linear-gradient(#bfb9b5,#d9d6d4)}#aa img:nth-child(4){background:#e3e3e5}
+#ap input{color:#F1EFE9;border-color:#AAA49A}#ap>img{mix-blend-mode:screen;padding:0}#ap .red{color:#ee8a80}
+#ap button:not(.pri):hover{background:#F1EFE9;color:#171717}#ap>button{padding-left:0}#ap>button:hover{padding-left:.6em}
+@media(max-width:760px){#aa{height:36vh;min-height:0;grid-template-rows:minmax(0,1fr);padding:48px 12px 12px}#aa img:nth-child(n+4){display:none}#aa img:nth-child(2){transform:translateY(-10px)}}
